@@ -9,7 +9,7 @@ Comecei a programar na faculdade. Antes disso eu fazia lives no TikTok, e foi ju
 ## Projetos
 
 **[Rota Fixa UTFPR](https://github.com/matheusbren/rota-fixa-utfpr)** ([abrir o app](https://rota-fixa-utfpr.onrender.com))<br>
-Caronas que se repetem toda semana entre a casa e o campus. O motorista publica a rota uma vez e o passageiro garante a vaga em todas as viagens. Feito em equipe, com Angular e Supabase.
+Caronas que se repetem toda semana entre a casa e o campus. O motorista publica a rota uma vez e as viagens das próximas quatro semanas aparecem sozinhas. Feito em equipe, com Angular e Supabase.
 
 **[Neon City Live](https://github.com/matheusbren/neon-city-live)**<br>
 Uma cidade futurista que o público constrói ao vivo no TikTok. Cada presente vira um andar, uma torre ou um socorro na hora da crise. Feito com TypeScript, WebSocket e SQLite.
